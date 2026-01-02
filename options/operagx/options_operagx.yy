@@ -1,0 +1,18 @@
+{
+  "resourceType": "GMOperaGXOptions",
+  "resourceVersion": "1.0",
+  "name": "operagx",
+  "option_operagx_version": "0.0.0.0",
+  "option_operagx_next_version": "1.0.0.0",
+  "option_operagx_game_name": "pingpong - wottoviz - noneclass",
+  "option_operagx_interpolate_pixels": false,
+  "option_operagx_scale": 0,
+  "option_operagx_texture_page": "2048x2048",
+  "option_operagx_display_cursor": true,
+  "option_operagx_guid": "6c45ea03-a150-4650-aeeb-ddf5893d9d2c",
+  "option_operagx_team_name": "Wottoviz studio",
+  "option_operagx_team_id": "9c3273f4-a444-4204-a860-84479d9a9fb1",
+  "option_operagx_editUrl": "https://dev.gx.games/games/6c45ea03-a150-4650-aeeb-ddf5893d9d2c/details",
+  "option_operagx_internalShareUrl": "",
+  "option_operagx_publicShareUrl": "",
+}
